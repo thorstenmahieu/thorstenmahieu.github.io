@@ -7,10 +7,11 @@ permalink: /ict-ideas
 
 
 {% comment %}
-- Running a private GPT with knowledge base using RAG
+{% - Running a private GPT with knowledge base using RAG %}
 {% endcomment %}
 
 - Mapping how my YouTube interests evolved over time
+- Making my own Spotify Wrapped
 - Analyzing Messenger data
 - Tracking expenses
 - Automatically mapping places I've been to on different administrative levels (country, region, city)
@@ -25,26 +26,26 @@ permalink: /ict-ideas
 - Watched series timeline
 - Watched movies timeline
 {% comment %}
-- Analyzing Sint Maarten song traditions
+{% - Analyzing Sint Maarten song traditions %}
 {% endcomment %}
-- Watched movies timeline
+{% - Watched movies timeline %}
 {% comment %}
-- Making a custom Obsidian plugin
-- A year in review for each social media platform
+{% - Making a custom Obsidian plugin %}
+{% - A year in review for each social media platform %}
 {% endcomment %}
 
 - Making a Discord bot
 - Making a custom startpage Chrome extension
 - Watched movies timeline
 {% comment %}
-- Using Fatsecret API to automatically save food diary to markdown
-- Soundboard Chrome extention
+{% - Using Fatsecret API to automatically save food diary to markdown %}
+{% - Soundboard Chrome extention %}
 {% endcomment %}
 - Self-hosted recipe manager
 - Finding recurring motifs in music
 {% comment %}
-- MCP server
-- Search images with OCR
+{% - MCP server %}
+{% - Search images with OCR %}
 {% endcomment %}
 - Clustering of meme images (e.g. color histogram-based)
 
