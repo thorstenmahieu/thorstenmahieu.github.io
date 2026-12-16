@@ -27,16 +27,12 @@ permalink: /ict-ideas
 - Watched movies timeline
 {% comment %}
 {% - Analyzing Sint Maarten song traditions %}
-{% endcomment %}
-{% - Watched movies timeline %}
-{% comment %}
 {% - Making a custom Obsidian plugin %}
 {% - A year in review for each social media platform %}
 {% endcomment %}
 
 - Making a Discord bot
 - Making a custom startpage Chrome extension
-- Watched movies timeline
 {% comment %}
 {% - Using Fatsecret API to automatically save food diary to markdown %}
 {% - Soundboard Chrome extention %}
