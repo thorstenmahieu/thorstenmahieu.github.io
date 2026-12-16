@@ -25,22 +25,25 @@ permalink: /ict-ideas
 - YouTubers collabs graph
 - Watched series timeline
 - Watched movies timeline
+
 <!--
 - Analyzing Sint Maarten song traditions
 - Making a custom Obsidian plugin
 - A year in review for each social media platform
--->
+-->  
 - Making a Discord bot
 - Making a custom startpage Chrome extension
+
 <!--
 - Using Fatsecret API to automatically save food diary to markdown
 - Soundboard Chrome extention
--->
+-->  
 - Self-hosted recipe manager
 - Finding recurring motifs in music
+
 <!--
 - MCP server
 - Search images with OCR
--->
+-->  
 - Clustering of meme images (e.g. color histogram-based)
 
